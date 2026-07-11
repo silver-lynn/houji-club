@@ -1,0 +1,12 @@
+node_modules/
+.runtime/
+node-v*.zip
+dist/
+*.tsbuildinfo
+test-results/
+playwright-report/
+dev-server*.log
+.spec-docx/
+.visual-qa/
+public/fonts/MaShanZheng-Regular.ttf
+public/assets/*.png
